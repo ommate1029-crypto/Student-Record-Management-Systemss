@@ -190,3 +190,20 @@ and save them permanently.
 
 ## Author
 Python Student Project
+
+
+
+flow chart
+
+
+Main menu flowchart:
+
+Start → Load Data → Display Menu → Select Option → Execute Operation → Return to Menu → Exit → Stop
+
+Add student flowchart:
+
+Start → Enter Roll Number → Check Existing Roll → Enter Student Details → Validate → Save Data → Display Success → Stop
+
+Grade calculation flowchart:
+
+Start → Calculate Average → Average ≥ 90? → A → Otherwise Check Next Range → Assign Grade → Display Grade → Stop
